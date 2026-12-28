@@ -1,0 +1,10 @@
+{
+    "description": "Personal developer portfolio",
+    "owner": {
+        "username": "Ivanych28",
+        "email": "syrvachev2008@mail.ru"
+    },
+    "records": {
+        "CNAME": "ivanych28.github.io"
+    }
+}
